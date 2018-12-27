@@ -18,7 +18,6 @@ Bảng so sánh giữa mạch phổ thông Arduino UNO và MinhUNO32 BLE
 | Dòng xuất ra tối đa (5V) | 1A | 3A |
 | Dòng xuất ra tối đa (3.3V) | 200mA | 500mA |
 | Hỗ trợ Arduino IDE| Có | Có |
-| Thư viện hỗ trợ | 100% | 95% |
 | Tích hợp BLE | Không | Có (Module HM-11) |
 
 MinhUNO32 BLE là bo mạch thích hợp cho bạn nào muốn sức mạnh của chip STM32F103 và sự tiện dụng của Arduino IDE. Ngoài ra, bo mạch này hoàn toàn open source nên tất cả các thiết kế đều được upload tại trang github này. Bo mạch này được thiết kế dựa trên bo mạch Maple Mini nên các bạn có thể sang trang:
