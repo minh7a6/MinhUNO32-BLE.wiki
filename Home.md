@@ -21,6 +21,7 @@ Bảng thông số kỹ thuật MinhUNO32 BLE:
 | Tích hợp BLE | Module HM-11 |
 | Tích hợp IMU | TDK Invensense MPU-6050 |
 | Tích hợp cảm biến nhiệt độ | Microchip MCP9808 |
+
 MinhUNO32 BLE là bo mạch thích hợp cho bạn nào muốn sức mạnh của chip STM32F103 và sự tiện dụng của Arduino IDE. Ngoài ra, bo mạch này hoàn toàn open source nên tất cả các thiết kế đều được upload tại trang github này. Bo mạch này được thiết kế dựa trên bo mạch Maple Mini nên các bạn có thể sang trang:
 https://github.com/leaflabs/maplemini
 để lấy thiết kế và bootloader tại: https://github.com/rogerclarkmelbourne/STM32duino-bootloader . 
