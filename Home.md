@@ -9,6 +9,7 @@ Bảng so sánh giữa mạch phổ thông Arduino UNO và MinhUNO32 BLE
 | MCU |	Microchip ATmega328P | STMicroelectronics STM32F103CBT6 |
 | Cấu trúc | 8-bit | 32-bit | 
 | Tốc độ | 16MHz | 72Mhz |
+| Bộ nhớ Flash | 32KB | 128KB |
 | PWM Pins | 6 | 12 |
 | Analog Input | 6 | 9 |
 | Số cổng UART | 1 | 3 (chân UART3 được dùng cho BLE) |
