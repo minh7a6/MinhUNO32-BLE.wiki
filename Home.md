@@ -13,7 +13,7 @@ Bảng so sánh giữa mạch phổ thông Arduino UNO và MinhUNO32 BLE
 | Analog Input | 6 | 9 |
 | Số cổng UART | 1 | 3 (chân UART3 được dùng cho BLE) |
 | Logic Level | 5V | 3.3V (cần module logic level converter cho kết nối với 5V)|
-| Nguồn vào tối đa | 7 – 12V | 5.5 – 18V |
+| Nguồn vào cho phép | 7 – 12V | 5.5 – 18V |
 | Dòng xuất ra tối đa (5V) | 1A | 3A |
 | Dòng xuất ra tối đa (3.3V) | 200mA | 500mA |
 | Hỗ trợ Arduino IDE| Có | Có |
