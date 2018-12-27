@@ -12,7 +12,7 @@ Bảng so sánh giữa mạch phổ thông Arduino UNO và MinhUNO32 BLE
 | PWM Pins | 6 | 12 |
 | Analog Input | 6 | 9 |
 | Số cổng UART | 1 | 3 (chân UART3 được dùng cho BLE) |
-| Logic Level | 5V | 3.3V |
+| Logic Level | 5V | 3.3V (cần module logic level converter cho kết nối với 5V)|
 | Nguồn vào tối đa | 7 – 12V | 5.5 – 18V |
 | Dòng xuất ra (5V) | 1A | 3A |
 | Dòng xuất ra (3.3V) | 200mA | 500mA |
@@ -22,4 +22,4 @@ Bảng so sánh giữa mạch phổ thông Arduino UNO và MinhUNO32 BLE
 
 MinhUNO32 BLE là bo mạch thích hợp cho bạn nào muốn sức mạnh của chip STM32F103 và sự tiện dụng của Arduino IDE. Ngoài ra, bo mạch này hoàn toàn open source nên tất cả các thiết kế đều được upload tại trang github này. Bo mạch này được thiết kế dựa trên bo mạch Maple Mini nên các bạn có thể sang trang:
 https://github.com/leaflabs/maplemini
-và bootloader tại: https://github.com/rogerclarkmelbourne/STM32duino-bootloader . 
+để lấy thiết kế và bootloader tại: https://github.com/rogerclarkmelbourne/STM32duino-bootloader . 
