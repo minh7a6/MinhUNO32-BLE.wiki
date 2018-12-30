@@ -8,8 +8,9 @@ Bảng thông số kỹ thuật MinhUNO32 BLE:
 | --- | --- |
 | MCU | STMicroelectronics STM32F103CBT6 |
 | Cấu trúc | 32-bit | 
-| Tốc độ | 72Mhz |
-| Bộ nhớ Flash | 128KB |
+| Tốc độ tối đa | 72Mhz |
+| SRAM | 20kB |
+| Bộ nhớ Flash | 128kB |
 | PWM Pins | 12 |
 | Analog Input | 9 |
 | Số cổng UART | 3 (cổng UART3 được dùng cho BLE) |
